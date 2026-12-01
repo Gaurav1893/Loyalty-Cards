@@ -37,6 +37,31 @@ class DashboardPage extends BasePage {
     await dashboardButton.click();
 
     console.log('Clicked Go to Dashboard.');
+    
+  }
+  async clickEditLocations() {
+    const editLocationsButton = this.page
+      .getByText('Edit Locations', { exact: true })
+      .first();
+  
+    await editLocationsButton.waitFor({
+      state: 'visible',
+    });
+  
+    await editLocationsButton.click();
+  }
+  async verifyMyCardPageDisplayed() {
+    console.log('Checking My Card page...');
+  
+    const editLocations = this.page
+      .getByText('Edit Locations', { exact: true })
+      .first();
+  
+    await expect(editLocations).toBeVisible({
+      timeout: 15000,
+    });
+  
+    console.log('My Card page is displayed.');
   }
 }
 

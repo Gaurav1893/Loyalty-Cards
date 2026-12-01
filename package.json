@@ -9,7 +9,11 @@
     "test:debug": "playwright test --debug",
     "report": "playwright show-report"
   },
-  "keywords": ["playwright", "automation", "pom"],
+  "keywords": [
+    "playwright",
+    "automation",
+    "pom"
+  ],
   "author": "",
   "license": "ISC",
   "devDependencies": {
@@ -19,6 +23,7 @@
   "dependencies": {
     "imapflow": "^1.0.164",
     "mailosaur": "^8.8.0",
+    "mailparser": "^3.9.23",
     "mailslurp-client": "^15.20.2"
   }
 }

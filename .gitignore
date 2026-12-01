@@ -1,8 +1,1 @@
-node_modules/
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
-.env
-test-results/.email-pool-index
-*.log
+node_modules/echo .envecho .env.*echo playwright-report/echo test-results/echo blob-report/
