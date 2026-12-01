@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Playwright Automation – Sign Up, OTP & Onboarding
 
 Playwright Test framework (JavaScript + Page Object Model) covering:
@@ -123,3 +124,6 @@ Open Login → Verify Login Page → Click Sign Up → Verify Sign Up Page
 - 180s test timeout / 15s expect timeout
 - HTML report
 - Screenshot, trace, and video on failure
+=======
+# Stamps
+>>>>>>> 8801e7a7eb09620e67109f724ca914f6d7183bf8
